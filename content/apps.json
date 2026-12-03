@@ -1,0 +1,188 @@
+{
+  "site": {
+    "name": "Gapsken Tech",
+    "tagline": "Crafting thoughtful apps for everyday life.",
+    "description": "Gapsken Tech builds simple, privacy-friendly mobile apps. Explore our portfolio, and find the privacy policy and terms for each app.",
+    "url": "https://gapsken-tech.github.io/home",
+    "repoUrl": "https://github.com/gapsken-tech/home",
+    "contactEmail": ""
+  },
+  "apps": [
+    {
+      "slug": "orca-media-player",
+      "name": "Orca Media Player",
+      "tagline": "Your music, videos and streams in one immersive player.",
+      "description": "Orca Media Player is a modern media player for the music and videos on your phone. It brings an immersive audio player with synced lyrics, a gesture-driven video player, IPTV and network streaming, and a 10-band equalizer together in one sleek app. No account needed.",
+      "category": "Video Players & Editors",
+      "platforms": ["Android"],
+      "status": "Available",
+      "colors": ["#1E90FF", "#14B8C4"],
+      "playStoreUrl": "https://play.google.com/store/apps/details?id=com.gapsen.orcaplayer",
+      "features": [
+        "Immersive music player with time-synced, karaoke-style lyrics",
+        "Borderless video player with gesture controls and smart resume",
+        "Picture-in-picture, subtitles and multi-track audio",
+        "10-band equalizer with 24 presets and a +12 dB pre-amp",
+        "IPTV playlists with a programme guide, plus direct URL streaming",
+        "Folder explorer, playlists, favorites and a drag-to-reorder queue",
+        "Light, dark and custom accent themes"
+      ],
+      "privacy": {
+        "effectiveDate": "2026-12-03",
+        "dataCollected": [
+          { "type": "Crash logs and diagnostics", "purpose": "Sent automatically when the App crashes, so we can find and fix bugs. You can turn this off at any time in About → Send crash reports." },
+          { "type": "Device or other IDs", "purpose": "A Firebase installation ID, used to deliver announcements and app configuration (such as update prompts). It is not linked to your name or any account." }
+        ],
+        "permissions": [
+          { "name": "Music and audio, Videos (Storage on Android 12 and below)", "purpose": "To find and play the media files stored on your device." },
+          { "name": "Notifications", "purpose": "To show playback controls and, if enabled, announcements and reminders." },
+          { "name": "Foreground service and wake lock", "purpose": "To keep playing music in the background and with the screen off." },
+          { "name": "Alarms and run at startup", "purpose": "To deliver scheduled notifications on time and restore them after your device restarts." },
+          { "name": "Internet and network state", "purpose": "For streaming, IPTV, lyrics, artwork, crash reports and update checks." }
+        ],
+        "thirdParties": [
+          { "name": "Firebase Crashlytics (Google)", "purpose": "Crash reports, which you can turn off in the App.", "policyUrl": "https://firebase.google.com/support/privacy" },
+          { "name": "Firebase Cloud Messaging and Remote Config (Google)", "purpose": "Announcements, which you can turn off in More → Other → Announcements, and app configuration such as update prompts.", "policyUrl": "https://firebase.google.com/support/privacy" },
+          { "name": "Google Play in-app updates and reviews", "purpose": "To offer app updates and let you rate the App without leaving it.", "policyUrl": "https://policies.google.com/privacy" },
+          { "name": "LRCLIB (lrclib.net)", "purpose": "When lyrics are enabled, the artist name and track title of the song you play are sent to find its lyrics. You can turn lyrics fetching off in settings." },
+          { "name": "MusicBrainz and Cover Art Archive", "purpose": "Track details such as artist, album and title may be sent to look up album artwork.", "policyUrl": "https://metabrainz.org/privacy" }
+        ],
+        "extraSections": [
+          {
+            "heading": "Network streams and IPTV",
+            "paragraphs": [
+              "When you play a network stream or an IPTV playlist, the App connects directly to the address you provide. Those servers are not operated by us, and what they receive (such as your IP address) is governed by their own policies. Playlists and favorites you add are stored only on your device."
+            ]
+          }
+        ]
+      },
+      "terms": {
+        "effectiveDate": "2026-12-03",
+        "extraSections": [
+          {
+            "heading": "Streams and third-party content",
+            "paragraphs": [
+              "Orca Media Player does not provide, host or curate any media, channels or streams. You are solely responsible for the files, playlists, IPTV sources and URLs you play, and for having the right to access them. Lyrics and artwork are provided by third-party services and may be incomplete or inaccurate."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "slug": "huecam",
+      "name": "HueCam",
+      "tagline": "Shoot with your own LUTs, live.",
+      "description": "HueCam is a camera for people who grade with LUTs. Import your .cube files once, then frame every shot with the final look on screen. Photos and videos come out with the LUT baked in, or clean with a sidecar file for grading later.",
+      "category": "Photography",
+      "platforms": ["Android"],
+      "status": "Available",
+      "colors": ["#2E8090", "#DB5B3B"],
+      "playStoreUrl": "https://play.google.com/store/apps/details?id=com.huecam.app",
+      "features": [
+        "Live LUT preview with an intensity slider and before/after split",
+        "Import .cube, .3dl, .dat and Hald CLUT LUTs, or use 82 built-in looks",
+        "Photo with RAW DNG, video up to 4K, slow motion, timelapse and open gate",
+        "HueCam Log and 10-bit HLG capture where supported",
+        "Pro controls: ISO, shutter, white balance, focus and exposure lock",
+        "Histogram, zebras, focus peaking and false colour",
+        "In-app gallery to review, share and grade your captures"
+      ],
+      "privacy": {
+        "effectiveDate": "2026-12-03",
+        "dataCollected": [
+          { "type": "Crash logs and diagnostics", "purpose": "Only if you turn on crash reports in the App (they are off by default), so we can find and fix bugs." },
+          { "type": "Device or other IDs", "purpose": "A Firebase installation ID, used by Remote Config to deliver app configuration such as update prompts. It is not linked to your name or any account." }
+        ],
+        "permissions": [
+          { "name": "Camera", "purpose": "To show the live preview and take photos and videos." },
+          { "name": "Microphone", "purpose": "To record sound with your videos." }
+        ],
+        "thirdParties": [
+          { "name": "Firebase Crashlytics (Google)", "purpose": "Crash reports, sent only if you opt in.", "policyUrl": "https://firebase.google.com/support/privacy" },
+          { "name": "Firebase Remote Config (Google)", "purpose": "App configuration, such as required or optional update prompts.", "policyUrl": "https://firebase.google.com/support/privacy" }
+        ],
+        "extraSections": [
+          {
+            "heading": "Your photos, videos and LUTs",
+            "paragraphs": [
+              "Camera and microphone are used on your device only. Your photos, videos and LUT files are saved on your device and are never uploaded or collected by us. They leave your device only when you choose to share them."
+            ]
+          }
+        ]
+      },
+      "terms": {
+        "effectiveDate": "2026-12-03",
+        "extraSections": [
+          {
+            "heading": "LUTs and device support",
+            "paragraphs": [
+              "You are responsible for having the right to use any LUT files you import. Available capture modes and quality depend on your phone's camera hardware; features your device does not support are hidden or limited."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "slug": "knotely",
+      "name": "Knotely",
+      "tagline": "Think it. Note it. Do it.",
+      "description": "Knotely is a notes and tasks app that brings linked Markdown notes, structured tasks, reminders, search, encrypted attachments and app lock together in a calm workspace. It works offline, with no account, subscription or Knotely server.",
+      "category": "Productivity",
+      "platforms": ["Android"],
+      "status": "Available",
+      "colors": ["#2E7D66", "#5FC9A8"],
+      "playStoreUrl": "https://play.google.com/store/apps/details?id=com.knotely.app",
+      "features": [
+        "Live Markdown notes with wiki links, backlinks and templates",
+        "Tasks with subtasks, recurrence, reminders and a calendar",
+        "Instant on-device search and a command palette",
+        "Encrypted database and attachments, with PIN or biometric lock",
+        "Encrypted backups, with optional Google Drive backup",
+        "Optional AI: on-device, or with your own provider key",
+        "Home-screen widgets and quick capture"
+      ],
+      "privacy": {
+        "effectiveDate": "2026-12-03",
+        "dataCollected": [],
+        "permissions": [
+          { "name": "Notifications", "purpose": "To show task and note reminders." },
+          { "name": "Alarms and reminders, run at startup", "purpose": "To deliver reminders at the exact time you set, and restore them after your device restarts." },
+          { "name": "Biometric", "purpose": "To unlock the App with your fingerprint or face. Biometric data is handled by Android and never reaches the App or us." },
+          { "name": "Internet and network state", "purpose": "Used only for the optional Google Drive backup and AI features you turn on." }
+        ],
+        "thirdParties": [
+          { "name": "Google Drive (optional)", "purpose": "If you turn on Drive backup, your encrypted backup files are stored in a private app folder in your own Google Drive.", "policyUrl": "https://policies.google.com/privacy" },
+          { "name": "OpenAI, Anthropic, Google Gemini or an OpenAI-compatible service (optional)", "purpose": "If you add your own API key and approve a request, the note or task content you choose is sent to that provider to generate a response." },
+          { "name": "Google ML Kit (on-device)", "purpose": "On supported devices, AI features can run entirely on your phone. This content is not sent off the device.", "policyUrl": "https://developers.google.com/ml-kit/terms" }
+        ],
+        "extraSections": [
+          {
+            "heading": "Encryption and backups",
+            "paragraphs": [
+              "Your notes, tasks and attachments are stored in an encrypted database on your device, protected by keys kept in the Android Keystore. Android's automatic cloud backup is turned off for the App.",
+              "Backup files you create are encrypted with a recovery secret that we never receive or store. If you lose it, we cannot recover your backup. Readable exports (JSON, Markdown and CSV) are not encrypted; the App warns you before creating them."
+            ]
+          },
+          {
+            "heading": "Optional AI features",
+            "paragraphs": [
+              "AI features are off until you set them up. When you use a remote provider, the App asks for your consent before each request and shows what will be sent. Your API keys are stored encrypted on your device and are sent only to the provider you configured. Content sent to a provider is handled under that provider's own terms and privacy policy."
+            ]
+          }
+        ]
+      },
+      "terms": {
+        "effectiveDate": "2026-12-03",
+        "extraSections": [
+          {
+            "heading": "Backups, AI and your responsibilities",
+            "paragraphs": [
+              "You are responsible for keeping your recovery secret and backups safe. Because your data is encrypted with keys we never hold, we cannot restore lost data or backups.",
+              "AI-generated suggestions may be inaccurate. Review them before relying on them. If you connect your own AI provider, your use of that service is subject to its terms and any charges it applies."
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}
