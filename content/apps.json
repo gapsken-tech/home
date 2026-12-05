@@ -14,9 +14,14 @@
       "tagline": "Your music, videos and streams in one immersive player.",
       "description": "Orca Media Player is a modern media player for the music and videos on your phone. It brings an immersive audio player with synced lyrics, a gesture-driven video player, IPTV and network streaming, and a 10-band equalizer together in one sleek app. No account needed.",
       "category": "Video Players & Editors",
-      "platforms": ["Android"],
+      "platforms": [
+        "Android"
+      ],
       "status": "Available",
-      "colors": ["#1E90FF", "#14B8C4"],
+      "colors": [
+        "#1E90FF",
+        "#14B8C4"
+      ],
       "playStoreUrl": "https://play.google.com/store/apps/details?id=com.gapsen.orcaplayer",
       "features": [
         "Immersive music player with time-synced, karaoke-style lyrics",
@@ -30,22 +35,62 @@
       "privacy": {
         "effectiveDate": "2026-12-03",
         "dataCollected": [
-          { "type": "Crash logs and diagnostics", "purpose": "Sent automatically when the App crashes, so we can find and fix bugs. You can turn this off at any time in About → Send crash reports." },
-          { "type": "Device or other IDs", "purpose": "A Firebase installation ID, used to deliver announcements and app configuration (such as update prompts). It is not linked to your name or any account." }
+          {
+            "type": "Crash logs and diagnostics",
+            "purpose": "Sent automatically when the App crashes, so we can find and fix bugs. You can turn this off at any time in About → Send crash reports."
+          },
+          {
+            "type": "Device or other IDs",
+            "purpose": "A Firebase installation ID, used to deliver announcements and app configuration (such as update prompts). It is not linked to your name or any account."
+          }
         ],
         "permissions": [
-          { "name": "Music and audio, Videos (Storage on Android 12 and below)", "purpose": "To find and play the media files stored on your device." },
-          { "name": "Notifications", "purpose": "To show playback controls and, if enabled, announcements and reminders." },
-          { "name": "Foreground service and wake lock", "purpose": "To keep playing music in the background and with the screen off." },
-          { "name": "Alarms and run at startup", "purpose": "To deliver scheduled notifications on time and restore them after your device restarts." },
-          { "name": "Internet and network state", "purpose": "For streaming, IPTV, lyrics, artwork, crash reports and update checks." }
+          {
+            "name": "Music and audio, Videos (Storage on Android 12 and below)",
+            "purpose": "To find and play the media files stored on your device."
+          },
+          {
+            "name": "Notifications",
+            "purpose": "To show playback controls and, if enabled, announcements and reminders."
+          },
+          {
+            "name": "Foreground service and wake lock",
+            "purpose": "To keep playing music in the background and with the screen off."
+          },
+          {
+            "name": "Alarms and run at startup",
+            "purpose": "To deliver scheduled notifications on time and restore them after your device restarts."
+          },
+          {
+            "name": "Internet and network state",
+            "purpose": "For streaming, IPTV, lyrics, artwork, crash reports and update checks."
+          }
         ],
         "thirdParties": [
-          { "name": "Firebase Crashlytics (Google)", "purpose": "Crash reports, which you can turn off in the App.", "policyUrl": "https://firebase.google.com/support/privacy" },
-          { "name": "Firebase Cloud Messaging and Remote Config (Google)", "purpose": "Announcements, which you can turn off in More → Other → Announcements, and app configuration such as update prompts.", "policyUrl": "https://firebase.google.com/support/privacy" },
-          { "name": "Google Play in-app updates and reviews", "purpose": "To offer app updates and let you rate the App without leaving it.", "policyUrl": "https://policies.google.com/privacy" },
-          { "name": "LRCLIB (lrclib.net)", "purpose": "When lyrics are enabled, the artist name and track title of the song you play are sent to find its lyrics. You can turn lyrics fetching off in settings." },
-          { "name": "MusicBrainz and Cover Art Archive", "purpose": "Track details such as artist, album and title may be sent to look up album artwork.", "policyUrl": "https://metabrainz.org/privacy" }
+          {
+            "name": "Firebase Crashlytics (Google)",
+            "purpose": "Crash reports, which you can turn off in the App.",
+            "policyUrl": "https://firebase.google.com/support/privacy"
+          },
+          {
+            "name": "Firebase Cloud Messaging and Remote Config (Google)",
+            "purpose": "Announcements, which you can turn off in More → Other → Announcements, and app configuration such as update prompts.",
+            "policyUrl": "https://firebase.google.com/support/privacy"
+          },
+          {
+            "name": "Google Play in-app updates and reviews",
+            "purpose": "To offer app updates and let you rate the App without leaving it.",
+            "policyUrl": "https://policies.google.com/privacy"
+          },
+          {
+            "name": "LRCLIB (lrclib.net)",
+            "purpose": "When lyrics are enabled, the artist name and track title of the song you play are sent to find its lyrics. You can turn lyrics fetching off in settings."
+          },
+          {
+            "name": "MusicBrainz and Cover Art Archive",
+            "purpose": "Track details such as artist, album and title may be sent to look up album artwork.",
+            "policyUrl": "https://metabrainz.org/privacy"
+          }
         ],
         "extraSections": [
           {
@@ -69,14 +114,105 @@
       }
     },
     {
+      "slug": "orca-studio",
+      "name": "Orca Studio",
+      "tagline": "Edit videos fully offline. No watermark, no ads, no account.",
+      "description": "Orca Studio is a video editor that works entirely on your phone. Every feature works in airplane mode and your videos never leave your device. A multi-track timeline, text, stickers, music, transitions and up to 4K export, with no watermark, no ads, no subscription and no sign-in.",
+      "category": "Video Players & Editors",
+      "platforms": [
+        "Android"
+      ],
+      "status": "Available",
+      "colors": [
+        "#2563EB",
+        "#06B6D4"
+      ],
+      "playStoreUrl": "https://play.google.com/store/apps/details?id=com.orcastudio.app",
+      "features": [
+        "Multi-track timeline with picture-in-picture, overlays and music lanes",
+        "Trim, split, reorder, duplicate and delete clips, with undo",
+        "Crop, zoom, rotate, and aspect ratios for 9:16, 1:1, 4:5 and 16:9",
+        "Text in 10 fonts with animations, 40+ stickers and photo overlays",
+        "Music and voice-over tracks with volume, fades and waveforms",
+        "Crossfade, fade, dip, zoom and slide transitions",
+        "Export up to 4K at 24, 30 or 60 fps, saved to Movies/Orca"
+      ],
+      "privacy": {
+        "effectiveDate": "2026-12-05",
+        "dataCollected": [
+          {
+            "type": "Crash logs and diagnostics",
+            "purpose": "Sent automatically when the App crashes (stack trace, phone model, Android and App version, free memory and storage), so we can find and fix bugs. Reports never include your videos, photos, music, project names, overlay text or file names. You can turn this off at any time in Settings → Send crash reports. Reports are deleted after 90 days."
+          },
+          {
+            "type": "Device or other IDs",
+            "purpose": "A random Crashlytics installation ID attached to crash reports. It is not linked to you, your Google account or your phone number."
+          }
+        ],
+        "permissions": [
+          {
+            "name": "Notifications",
+            "purpose": "To show export progress and let you know when a video is saved."
+          },
+          {
+            "name": "Microphone",
+            "purpose": "Only when you record a voice-over. The recording stays in the project on your device and is never sent anywhere."
+          },
+          {
+            "name": "Foreground service",
+            "purpose": "To keep exporting your video while you use other apps."
+          },
+          {
+            "name": "Internet",
+            "purpose": "Only to send crash reports, as described above."
+          },
+          {
+            "name": "Photos, videos and music",
+            "purpose": "The App uses the Android picker, so it sees only the files you choose."
+          }
+        ],
+        "thirdParties": [
+          {
+            "name": "Firebase Crashlytics (Google)",
+            "purpose": "Crash reports, which you can turn off in the App.",
+            "policyUrl": "https://firebase.google.com/support/privacy"
+          }
+        ],
+        "extraSections": [
+          {
+            "heading": "Your videos stay on your phone",
+            "paragraphs": [
+              "Editing, preview and export all run on your device, with or without an internet connection. Orca Studio does not upload, copy or share your videos, photos, music, projects, text or stickers. It has no account, no ads, no analytics and no tracking. Exported videos are saved to the Movies/Orca folder on your device."
+            ]
+          }
+        ]
+      },
+      "terms": {
+        "effectiveDate": "2026-12-05",
+        "extraSections": [
+          {
+            "heading": "Your content",
+            "paragraphs": [
+              "You are responsible for having the right to use the videos, photos, music and other media you edit and export with Orca Studio. Available export resolutions and frame rates depend on your phone's hardware."
+            ]
+          }
+        ]
+      }
+    },
+    {
       "slug": "huecam",
       "name": "HueCam",
       "tagline": "Shoot with your own LUTs, live.",
       "description": "HueCam is a camera for people who grade with LUTs. Import your .cube files once, then frame every shot with the final look on screen. Photos and videos come out with the LUT baked in, or clean with a sidecar file for grading later.",
       "category": "Photography",
-      "platforms": ["Android"],
+      "platforms": [
+        "Android"
+      ],
       "status": "Available",
-      "colors": ["#2E8090", "#DB5B3B"],
+      "colors": [
+        "#2E8090",
+        "#DB5B3B"
+      ],
       "playStoreUrl": "https://play.google.com/store/apps/details?id=com.huecam.app",
       "features": [
         "Live LUT preview with an intensity slider and before/after split",
@@ -90,16 +226,36 @@
       "privacy": {
         "effectiveDate": "2026-12-03",
         "dataCollected": [
-          { "type": "Crash logs and diagnostics", "purpose": "Only if you turn on crash reports in the App (they are off by default), so we can find and fix bugs." },
-          { "type": "Device or other IDs", "purpose": "A Firebase installation ID, used by Remote Config to deliver app configuration such as update prompts. It is not linked to your name or any account." }
+          {
+            "type": "Crash logs and diagnostics",
+            "purpose": "Only if you turn on crash reports in the App (they are off by default), so we can find and fix bugs."
+          },
+          {
+            "type": "Device or other IDs",
+            "purpose": "A Firebase installation ID, used by Remote Config to deliver app configuration such as update prompts. It is not linked to your name or any account."
+          }
         ],
         "permissions": [
-          { "name": "Camera", "purpose": "To show the live preview and take photos and videos." },
-          { "name": "Microphone", "purpose": "To record sound with your videos." }
+          {
+            "name": "Camera",
+            "purpose": "To show the live preview and take photos and videos."
+          },
+          {
+            "name": "Microphone",
+            "purpose": "To record sound with your videos."
+          }
         ],
         "thirdParties": [
-          { "name": "Firebase Crashlytics (Google)", "purpose": "Crash reports, sent only if you opt in.", "policyUrl": "https://firebase.google.com/support/privacy" },
-          { "name": "Firebase Remote Config (Google)", "purpose": "App configuration, such as required or optional update prompts.", "policyUrl": "https://firebase.google.com/support/privacy" }
+          {
+            "name": "Firebase Crashlytics (Google)",
+            "purpose": "Crash reports, sent only if you opt in.",
+            "policyUrl": "https://firebase.google.com/support/privacy"
+          },
+          {
+            "name": "Firebase Remote Config (Google)",
+            "purpose": "App configuration, such as required or optional update prompts.",
+            "policyUrl": "https://firebase.google.com/support/privacy"
+          }
         ],
         "extraSections": [
           {
@@ -128,9 +284,14 @@
       "tagline": "Think it. Note it. Do it.",
       "description": "Knotely is a notes and tasks app that brings linked Markdown notes, structured tasks, reminders, search, encrypted attachments and app lock together in a calm workspace. It works offline, with no account, subscription or Knotely server.",
       "category": "Productivity",
-      "platforms": ["Android"],
+      "platforms": [
+        "Android"
+      ],
       "status": "Available",
-      "colors": ["#2E7D66", "#5FC9A8"],
+      "colors": [
+        "#2E7D66",
+        "#5FC9A8"
+      ],
       "playStoreUrl": "https://play.google.com/store/apps/details?id=com.knotely.app",
       "features": [
         "Live Markdown notes with wiki links, backlinks and templates",
@@ -145,15 +306,38 @@
         "effectiveDate": "2026-12-03",
         "dataCollected": [],
         "permissions": [
-          { "name": "Notifications", "purpose": "To show task and note reminders." },
-          { "name": "Alarms and reminders, run at startup", "purpose": "To deliver reminders at the exact time you set, and restore them after your device restarts." },
-          { "name": "Biometric", "purpose": "To unlock the App with your fingerprint or face. Biometric data is handled by Android and never reaches the App or us." },
-          { "name": "Internet and network state", "purpose": "Used only for the optional Google Drive backup and AI features you turn on." }
+          {
+            "name": "Notifications",
+            "purpose": "To show task and note reminders."
+          },
+          {
+            "name": "Alarms and reminders, run at startup",
+            "purpose": "To deliver reminders at the exact time you set, and restore them after your device restarts."
+          },
+          {
+            "name": "Biometric",
+            "purpose": "To unlock the App with your fingerprint or face. Biometric data is handled by Android and never reaches the App or us."
+          },
+          {
+            "name": "Internet and network state",
+            "purpose": "Used only for the optional Google Drive backup and AI features you turn on."
+          }
         ],
         "thirdParties": [
-          { "name": "Google Drive (optional)", "purpose": "If you turn on Drive backup, your encrypted backup files are stored in a private app folder in your own Google Drive.", "policyUrl": "https://policies.google.com/privacy" },
-          { "name": "OpenAI, Anthropic, Google Gemini or an OpenAI-compatible service (optional)", "purpose": "If you add your own API key and approve a request, the note or task content you choose is sent to that provider to generate a response." },
-          { "name": "Google ML Kit (on-device)", "purpose": "On supported devices, AI features can run entirely on your phone. This content is not sent off the device.", "policyUrl": "https://developers.google.com/ml-kit/terms" }
+          {
+            "name": "Google Drive (optional)",
+            "purpose": "If you turn on Drive backup, your encrypted backup files are stored in a private app folder in your own Google Drive.",
+            "policyUrl": "https://policies.google.com/privacy"
+          },
+          {
+            "name": "OpenAI, Anthropic, Google Gemini or an OpenAI-compatible service (optional)",
+            "purpose": "If you add your own API key and approve a request, the note or task content you choose is sent to that provider to generate a response."
+          },
+          {
+            "name": "Google ML Kit (on-device)",
+            "purpose": "On supported devices, AI features can run entirely on your phone. This content is not sent off the device.",
+            "policyUrl": "https://developers.google.com/ml-kit/terms"
+          }
         ],
         "extraSections": [
           {
