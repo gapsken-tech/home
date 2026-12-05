@@ -67,6 +67,7 @@ These must match what the app actually does and what you declare in the Play Con
 - `dataCollected`: `[{ "type": "Crash logs", "purpose": "..." }]`. Leave it empty if the app collects nothing.
 - `permissions`: every sensitive Android permission the app requests, with its purpose.
 - `thirdParties`: SDKs such as AdMob, Firebase Analytics or Crashlytics: `[{ "name": "...", "purpose": "...", "policyUrl": "..." }]`.
+- `retentionNotes` (optional): `["..."]` extra paragraphs for the *Data retention and deletion* section.
 - `extraSections` (optional, also on `terms`): `[{ "heading": "...", "paragraphs": ["..."] }]` for app-specific clauses.
 - `terms.governingLaw` (optional): for example `"India"`.
 

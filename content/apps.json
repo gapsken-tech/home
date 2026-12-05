@@ -145,14 +145,22 @@
             "purpose": "Sent automatically when the App crashes (stack trace, phone model, Android and App version, free memory and storage), so we can find and fix bugs. Reports never include your videos, photos, music, project names, overlay text or file names. You can turn this off at any time in Settings → Send crash reports. Reports are deleted after 90 days."
           },
           {
+            "type": "App update check",
+            "purpose": "The App periodically checks with Firebase Remote Config whether a newer version is available, so it can prompt you to update. This request includes a Firebase installation ID, the App version and basic device information (such as Android version and language). It never includes your videos, projects or files."
+          },
+          {
+            "type": "Push notifications",
+            "purpose": "The App registers with Firebase Cloud Messaging to receive news and update notifications. This creates a push token that identifies the App installation, not you."
+          },
+          {
             "type": "Device or other IDs",
-            "purpose": "A random Crashlytics installation ID attached to crash reports. It is not linked to you, your Google account or your phone number."
+            "purpose": "A random Firebase installation ID and a push token, used for crash reports, update checks and notifications. They are not linked to you, your Google account or your phone number."
           }
         ],
         "permissions": [
           {
             "name": "Notifications",
-            "purpose": "To show export progress and let you know when a video is saved."
+            "purpose": "To show export progress, let you know when a video is saved, and show news and update notifications. You can turn notifications off in your device settings at any time."
           },
           {
             "name": "Microphone",
@@ -164,7 +172,7 @@
           },
           {
             "name": "Internet",
-            "purpose": "Only to send crash reports, as described above."
+            "purpose": "Only to send crash reports (if enabled), check for App updates and receive notifications, as described above. Editing never needs the internet."
           },
           {
             "name": "Photos, videos and music",
@@ -176,13 +184,26 @@
             "name": "Firebase Crashlytics (Google)",
             "purpose": "Crash reports, which you can turn off in the App.",
             "policyUrl": "https://firebase.google.com/support/privacy"
+          },
+          {
+            "name": "Firebase Remote Config (Google)",
+            "purpose": "Checks for App updates.",
+            "policyUrl": "https://firebase.google.com/support/privacy"
+          },
+          {
+            "name": "Firebase Cloud Messaging (Google)",
+            "purpose": "Delivers notifications.",
+            "policyUrl": "https://firebase.google.com/support/privacy"
           }
+        ],
+        "retentionNotes": [
+          "Installation IDs and push tokens are handled by Google under Firebase's data retention terms and are removed when you uninstall the App."
         ],
         "extraSections": [
           {
             "heading": "Your videos stay on your phone",
             "paragraphs": [
-              "Editing, preview and export all run on your device, with or without an internet connection. Orca Studio does not upload, copy or share your videos, photos, music, projects, text or stickers. It has no account, no ads, no analytics and no tracking. Exported videos are saved to the Movies/Orca folder on your device."
+              "Editing, preview and export all run on your device, with or without an internet connection. Orca Studio does not upload, copy or share your videos, photos, music, projects, text or stickers. It has no account, no ads, no analytics and no tracking. The only network use is crash reports, update checks and notifications, described above. Exported videos are saved to the Movies/Orca folder on your device."
             ]
           }
         ]

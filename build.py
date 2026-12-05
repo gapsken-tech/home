@@ -469,6 +469,7 @@ users or others.</p>"""))
 
     retention = ("<p>Data stored by the App stays on your device. You can delete it at any time by clearing the "
                  "App's data in your device settings or by uninstalling the App.</p>")
+    retention += "".join(f"<p>{e(par)}</p>" for par in pv.get("retentionNotes", []))
     if pv["dataCollected"]:
         retention += (f"<p>To ask us to delete any information we hold about you, contact us at "
                       f"{contact_html(site)}. We will respond within 30 days.</p>")
