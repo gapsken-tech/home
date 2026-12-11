@@ -32,7 +32,8 @@ TOP_INSET_Y, TOP_HALF = 32.0, 29.0            # inner top-face diamond: offset a
 # Flat colours, no gradients: the G and GAPSKEN share one ink.
 INK_ON_DARK = "#F5F7FA"                       # near-white, for dark backgrounds (the website)
 INK_ON_LIGHT = "#15171C"                      # near-black, for light backgrounds
-TILE = "#0B0C12"                              # favicon / app-tile background
+TILE = "#0B0C12"
+MARK_INK = "#00B1D3"                         # the mark is cyan on every background                              # favicon / app-tile background
 
 
 def body_top(x):
@@ -53,48 +54,39 @@ def pillar(fx, fy, x_cut):
 
 
 def shapes():
-    s = []
-    k1, k3 = CENTER - STROKE, CENTER + STROKE
-    fx1 = LEFT + PILLAR_L
-    fx2 = CENTER
-    fx3 = RIGHT - PILLAR_R
-    fy1 = PILLAR1_FRONT_Y
-    fy2 = fy1 - PILLAR_STEP
-    fy3 = fy2 - PILLAR_STEP
-    r1 = fx1 + PILLAR_R
+    """The new mark (traced from tools/src-art/mark.png): a slanted bar over a chevron "7"."""
+    return [
+        [(405, 3), (565, 3), (684, 212), (525, 212)],
+        [(372, 298), (733, 298), (773, 368), (565, 735), (405, 735), (572, 437), (292, 437)],
+    ]
 
-    # The G: left wall and pillar 1, bottom chevron, right wall, crossbar.
-    counter_low = COUNTER_BOTTOM + STROKE * T
-    s.append([
-        (RIGHT, BODY_TOP), (RIGHT, BOTTOM_WALL), (CENTER, BOTTOM_WALL + (RIGHT - CENTER) * T),
-        (LEFT, BOTTOM_WALL), (LEFT, fy1 - PILLAR_L * T), (fx1, fy1), (r1, fy1 - PILLAR_R * T),
-        (r1, PILLAR1_RIGHT_BOTTOM), (k1, PILLAR1_RIGHT_BOTTOM + (r1 - k1) * T),
-        (k1, COUNTER_BOTTOM), (CENTER, counter_low), (k3, counter_low - STROKE * T),
-        (k3, CROSSBAR_TOP), (CENTER, CROSSBAR_TOP + STROKE * T), (CENTER, body_top(CENTER)),
-    ])
 
-    # Pillars 2 and 3 stand behind their left neighbour: the right face stops a band above the
-    # G block, and a white gap separates it from the neighbour's right face.
-    s.append(pillar(fx2, fy2, x_cut=r1 + GAP))
-    s.append(pillar(fx3, fy3, x_cut=fx2 + PILLAR_R + GAP))
-
-    # Inner top faces: a smaller diamond set back on each pillar, leaving a white rim at the front.
-    for fx, fy in ((fx1, fy1), (fx2, fy2), (fx3, fy3)):
-        cx, cy = fx, fy - TOP_INSET_Y
-        h = TOP_HALF * T
-        s.append([(cx - TOP_HALF, cy), (cx, cy - h), (cx + TOP_HALF, cy), (cx, cy + h)])
-    return s
+def white_part():
+    """The white "C" of the mark, traced from tools/src-art/mark.png."""
+    from PIL import Image
+    from trace_wordmark import trace
+    im = Image.open(Path(__file__).parent / "src-art" / "mark.png").convert("RGBA")
+    w, h = im.size
+    px = im.load()
+    def on(x, y):
+        if not (0 <= x < w and 0 <= y < h):
+            return False
+        r, g, b, a = px[x, y]
+        return a >= 128 and r > 160 and g > 160 and b > 160
+    return trace(on, w, h)
 
 
 def mark_parts(pad=4, ink=INK_ON_DARK):
     """Return (width, height, inner_svg) for the mark, filled with one flat colour."""
     polys = shapes()
-    xs = [x for p in polys for x, _ in p]
-    ys = [y for p in polys for _, y in p]
+    white = white_part()
+    polys_all = polys + white
+    xs = [x for p in polys_all for x, _ in p]
+    ys = [y for p in polys_all for _, y in p]
     minx, miny = min(xs) - pad, min(ys) - pad
     w, h = max(xs) - minx + pad, max(ys) - miny + pad
-    d = "".join("M" + "L".join(f"{x - minx:.2f} {y - miny:.2f}" for x, y in p) + "Z" for p in polys)
-    return w, h, f'<path fill="{ink}" d="{d}"/>'
+    path = lambda ps: "".join("M" + "L".join(f"{x - minx:.2f} {y - miny:.2f}" for x, y in p) + "Z" for p in ps)
+    return w, h, f'<path fill="{ink}" d="{path(white)}"/><path fill="{MARK_INK}" d="{path(polys)}"/>'
 
 
 def svg(w, h, inner):
@@ -136,6 +128,29 @@ def main():
     inner = (f'<rect width="64" height="64" rx="14" fill="{TILE}"/>'
              + place_mark((64 - mw * s) / 2, (64 - mh * s) / 2, s))
     (IMG / "logo.svg").write_text(svg(64, 64, inner))
+    # Raster favicons for browsers without SVG favicon support (Safari, iOS home screen).
+    from PIL import Image, ImageDraw
+    polys, white = shapes(), white_part()
+    pts = [pt for p in polys + white for pt in p]
+    minx, miny = min(x for x, _ in pts), min(y for _, y in pts)
+    mw2, mh2 = max(x for x, _ in pts) - minx, max(y for _, y in pts) - miny
+    for name, size, rounded in (("favicon-32.png", 32, True), ("favicon-192.png", 192, True),
+                                ("apple-touch-icon.png", 180, False)):
+        ss = 8 * size  # supersample, then downscale for smooth edges
+        im = Image.new("RGBA", (ss, ss), (0, 0, 0, 0))
+        dr = ImageDraw.Draw(im)
+        if rounded:
+            dr.rounded_rectangle((0, 0, ss - 1, ss - 1), radius=ss * 14 // 64, fill=TILE)
+        else:
+            dr.rectangle((0, 0, ss, ss), fill=TILE)
+        k = ss * 0.78 / max(mw2, mh2)
+        ox, oy = (ss - mw2 * k) / 2, (ss - mh2 * k) / 2
+        tf = lambda p: [(ox + (x - minx) * k, oy + (y - miny) * k) for x, y in p]
+        for p in white:
+            dr.polygon(tf(p), fill=INK_ON_DARK)
+        for p in polys:
+            dr.polygon(tf(p), fill=MARK_INK)
+        im.resize((size, size), Image.LANCZOS).save(IMG / name)
     print("Wrote mark, lockups and favicon to", IMG)
 
 

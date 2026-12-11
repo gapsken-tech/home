@@ -16,12 +16,13 @@ Every app gets its own pages, generated from one data file:
 ```
 content/apps.json   # site settings + every app (the only file you normally edit)
 src/assets/         # CSS, JS (3D hero), brand logos, app icons
-  img/mark.svg                  # isometric block "G" with rising growth pillars
-  img/wordmark.svg              # GAPSKEN in Noto Serif Display SemiBold (OFL), outlined, +6% tracking
+  img/mark.svg                  # cyan slanted bar over a chevron "7" (from tools/src-art/mark.png)
+  img/wordmark.svg              # GAPSKEN, traced from tools/src-art/wordmark.png
   img/logo-on-dark.svg          # horizontal lockup, dark backgrounds
   img/logo-on-light.svg         # horizontal lockup, light backgrounds
   img/logo-stacked-on-*.svg     # mark above wordmark
   img/logo.svg                  # favicon / app-icon tile
+tools/trace_wordmark.py  # re-traces the wordmark PNG into wordmark.svg (needs Pillow)
 tools/logo.py       # regenerates the mark, lockups and favicon (python3 tools/logo.py)
 build.py            # generates the site into docs/
 docs/               # generated output served by GitHub Pages; do not edit by hand

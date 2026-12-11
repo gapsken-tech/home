@@ -210,10 +210,13 @@ def layout(site, apps, *, title, description, body, depth, path, scripts="", bod
 <meta property="og:description" content="{e(description)}">
 <meta property="og:url" content="{e(canonical)}">
 <meta name="theme-color" content="#07070d">
-<link rel="icon" href="{p}assets/img/logo.svg" type="image/svg+xml">
+<link rel="icon" href="{p}assets/img/logo.svg?v=2" type="image/svg+xml">
+<link rel="icon" href="{p}assets/img/favicon-32.png?v=2" type="image/png" sizes="32x32">
+<link rel="icon" href="{p}assets/img/favicon-192.png?v=2" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="{p}assets/img/apple-touch-icon.png?v=2">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{p}assets/css/style.css?v={V}">
 </head>
 <body class="{body_class}">

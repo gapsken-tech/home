@@ -13,7 +13,7 @@
       "name": "Orca Media Player",
       "tagline": "Your music, videos and streams in one immersive player.",
       "description": "Orca Media Player is a modern media player for the music and videos on your phone. It brings an immersive audio player with synced lyrics, a gesture-driven video player, IPTV and network streaming, and a 10-band equalizer together in one sleek app. No account needed.",
-      "category": "Video Players & Editors",
+      "category": "Video Player",
       "platforms": [
         "Android"
       ],
@@ -118,7 +118,7 @@
       "name": "Orca Studio",
       "tagline": "Edit videos fully offline. No watermark, no ads, no account.",
       "description": "Orca Studio is a video editor that works entirely on your phone. Every feature works in airplane mode and your videos never leave your device. A multi-track timeline, text, stickers, music, transitions and up to 4K export, with no watermark, no ads, no subscription and no sign-in.",
-      "category": "Video Players & Editors",
+      "category": "Video Editor",
       "platforms": [
         "Android"
       ],

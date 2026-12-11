@@ -12,7 +12,7 @@
   --radius: 18px;
   --max: 1180px;
   --font: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-  --display: var(--font);
+  --display: "Exo 2", var(--font);
   color-scheme: dark;
 }
 
@@ -29,7 +29,7 @@ body {
 img, svg { display: block; max-width: 100%; }
 a { color: var(--accent-2); text-decoration: none; }
 a:hover { text-decoration: underline; }
-h1, h2, h3 { font-family: var(--display); font-weight: 700; line-height: 1.15; letter-spacing: -.02em; margin: 0 0 .5em; }
+h1, h2, h3 { font-family: var(--display); font-weight: 700; line-height: 1.15; letter-spacing: .01em; margin: 0 0 .5em; }
 p { margin: 0 0 1em; }
 .muted { color: var(--muted); }
 .small { font-size: .85rem; }
