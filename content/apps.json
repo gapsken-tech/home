@@ -391,9 +391,9 @@
     },
     {
       "slug": "manta-downloader",
-      "name": "Manta Downloader",
+      "name": "Manta - Torrent Downloader",
       "tagline": "Torrent downloads that run entirely on your phone.",
-      "description": "Manta Downloader is a simple torrent downloader for Android 9 and later. Add a magnet link or .torrent file, choose the files you want, and let the download continue in the background. It has no server, no account, no ads and no analytics.",
+      "description": "Manta is a simple torrent downloader for Android 9 and later. Add a magnet link or .torrent file, choose the files you want, and let the download continue in the background. It has no server, no account, no ads and no analytics.",
       "category": "Tools",
       "platforms": [
         "Android"
@@ -403,6 +403,7 @@
         "#0B6A9A",
         "#25B5CF"
       ],
+      "playStoreUrl": "https://play.google.com/store/apps/details?id=com.manta.downloader",
       "features": [
         "Magnet links and .torrent files, including from other apps through the share menu",
         "Choose which files to download, and see whether they fit on your phone",
@@ -484,7 +485,7 @@
           {
             "heading": "Downloads, sharing and legal use",
             "paragraphs": [
-              "Manta Downloader does not provide, host, index or recommend any files or torrents. Files come directly from other people who share them, and we do not check or control them.",
+              "Manta - Torrent Downloader does not provide, host, index or recommend any files or torrents. Files come directly from other people who share them, and we do not check or control them.",
               "Only download files that you have the right to download and share. You are responsible for following the law where you live.",
               "While a file is downloading, your phone also uploads parts of it to others. This stops when the download is complete, unless you turn on sharing in Settings. Downloads and uploads use your internet connection, and your provider's charges may apply."
             ]
