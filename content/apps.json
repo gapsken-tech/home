@@ -388,6 +388,109 @@
           }
         ]
       }
+    },
+    {
+      "slug": "manta-downloader",
+      "name": "Manta Downloader",
+      "tagline": "Torrent downloads that run entirely on your phone.",
+      "description": "Manta Downloader is a simple torrent downloader for Android 9 and later. Add a magnet link or .torrent file, choose the files you want, and let the download continue in the background. It has no server, no account, no ads and no analytics.",
+      "category": "Tools",
+      "platforms": [
+        "Android"
+      ],
+      "status": "Coming soon",
+      "colors": [
+        "#0B6A9A",
+        "#25B5CF"
+      ],
+      "features": [
+        "Magnet links and .torrent files, including from other apps through the share menu",
+        "Choose which files to download, and see whether they fit on your phone",
+        "Downloads continue in the background, with pause and cancel in the notification",
+        "Wi-Fi only unless you allow mobile data",
+        "Limits for download speed, upload speed and downloads at the same time",
+        "Detailed view of files, pieces, connected people and trackers",
+        "Save to Downloads or a folder of your choice",
+        "Sharing after a download is off by default and ends by itself"
+      ],
+      "privacy": {
+        "effectiveDate": "2026-12-24",
+        "dataCollected": [],
+        "permissions": [
+          {
+            "name": "Internet and network state",
+            "purpose": "To download, and to wait for Wi-Fi when you have not allowed mobile data."
+          },
+          {
+            "name": "Notifications",
+            "purpose": "To show progress. The App works without this permission."
+          },
+          {
+            "name": "Background work",
+            "purpose": "To continue downloading when you leave the App."
+          },
+          {
+            "name": "Storage (Android 9 only)",
+            "purpose": "To save finished files to Downloads."
+          }
+        ],
+        "thirdParties": [
+          {
+            "name": "BitTorrent trackers",
+            "purpose": "Computers named in the link or torrent file. They receive your IP address and the identifier of the file, so that people can find each other. Whoever runs them decides what they keep."
+          },
+          {
+            "name": "Public BitTorrent directory (DHT)",
+            "purpose": "Computers in this directory receive the same information. To join it, the App may first contact dht.libtorrent.org, run by the makers of the BitTorrent software in the App."
+          },
+          {
+            "name": "Google STUN server (stun.l.google.com)",
+            "purpose": "Only for links that use trackers made for web browsers, the App may ask this server for your public IP address. Google then sees that address.",
+            "policyUrl": "https://policies.google.com/privacy"
+          }
+        ],
+        "retentionNotes": [
+          "Unfinished files and download data stay on your phone until you remove the download from the list. Uninstalling the App deletes its list, settings and unfinished files. Finished files stay until you delete them.",
+          "We hold no data about you, so there is nothing for us to delete. Information that other people and computers have already received cannot be called back."
+        ],
+        "extraSections": [
+          {
+            "heading": "What stays on your phone",
+            "paragraphs": [
+              "Your download list, your settings, the progress of each download and your files are stored only on your phone. The App can write to its own Downloads/Manta folder and to a folder that you choose. It does not look through your other files, contacts, photos or location."
+            ]
+          },
+          {
+            "heading": "What others can see when you download",
+            "paragraphs": [
+              "The App uses BitTorrent, which copies files directly between the people who have them. This starts only after you add a download.",
+              "People sharing the same file can see your IP address and which parts of the file you have. An IP address can show your approximate location and your internet provider.",
+              "Your phone uploads parts of the file to those people while it is downloading. If you turn on sharing in Settings, it continues for up to 24 hours after the download is complete.",
+              "Your local network can see that the App is looking for others with the same file, and the App may ask your router to accept connections for it.",
+              "This information is needed for downloading. It goes directly to those people and computers, never to us. Not all of it is encrypted, so your internet provider or network operator may also see that you use BitTorrent."
+            ]
+          },
+          {
+            "heading": "Intended audience",
+            "paragraphs": [
+              "The App is meant for adults and is not directed at children."
+            ]
+          }
+        ]
+      },
+      "terms": {
+        "effectiveDate": "2026-12-26",
+        "extraSections": [
+          {
+            "heading": "Downloads, sharing and legal use",
+            "paragraphs": [
+              "Manta Downloader does not provide, host, index or recommend any files or torrents. Files come directly from other people who share them, and we do not check or control them.",
+              "Only download files that you have the right to download and share. You are responsible for following the law where you live.",
+              "While a file is downloading, your phone also uploads parts of it to others. This stops when the download is complete, unless you turn on sharing in Settings. Downloads and uploads use your internet connection, and your provider's charges may apply."
+            ]
+          }
+        ]
+      }
     }
   ]
 }
